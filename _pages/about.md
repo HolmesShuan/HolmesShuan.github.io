@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am currently the co-founder of [FunAmi AI](https://funami.cn/#about), a company dedicated to promoting inclusive education through artificial intelligence (AI). Previously, I worked as an algorithm engineer specializing in E-commerce search at [Meituan (美团)](https://www.meituan.com/en-US/about-us). My research covers a wide range of topics, including computer vision and deep learning-based model compression. Throughout my career, I have been committed to advancing [autonomous driving](https://mad.meituan.com/) through visual perception. Then, I shifted my focus to generative search utilizing large language models (LLM) for various reasons, including [VLA for recommendation system](https://github.com/HolmesShuan/Vision-Language-Action-VLA-for-Recommendation-System).
+I am currently the co-founder of [FunAmi AI](https://funami.cn/#about), a company dedicated to promoting inclusive education through artificial intelligence (AI). Previously, I worked as an algorithm engineer specializing in E-commerce search at [Keeta](https://www.keeta-global.com/)/[Meituan (美团)](https://www.meituan.com/en-US/about-us). My research covers a wide range of topics, including computer vision and deep learning-based model compression. Throughout my career, I have been committed to advancing [autonomous driving](https://www.thewirechina.com/2025/10/26/chinas-delivery-revolution-china-automated-delivery-vehicles/) through visual perception. Then, I shifted my focus to generative search utilizing large language models (LLM) for various reasons, including [VLA for recommendation system](https://github.com/HolmesShuan/Vision-Language-Action-VLA-for-Recommendation-System).
 
-I worked on high-performance computing for deep neural networks on edge devices during my internship at [Maicro](https://www.maicro.com/). This included the development of neural network inference frameworks on ARM chips and the algorithm verification of the [Quantized Neural Process Unit (QNPU)](http://www.semiinsights.com/s/foundry/33/36933.shtml).
+I worked on high-performance computing for deep neural networks on edge devices during my internship at [Maicro](https://www.maicro.com/). This included the development of neural network inference frameworks on ARM chips and the algorithm verification of the [Quantized Neural Process Unit (QNPU)](https://www.kczg.org.cn/fruit/detail?id=514932).
 
 I earned my Ph.D. from the Institute of Automation, Chinese Academy of Sciences (CASIA) in 2022, under the esteemed guidance of Prof. [Jian Cheng](https://people.ucas.ac.cn/~chengjian). I received my B.S. degree from the Beijing University of Posts and Telecommunications (BUPT) in 2017.
 
@@ -40,9 +40,15 @@ I earned my Ph.D. from the Institute of Automation, Chinese Academy of Sciences 
 - **National Scholarship**, Chinese Academy of Sciences 2020
 
 ## Authored Book
-- I am honored to have participated in the writing of the book "[深度神经网络高效计算](https://www.phei.com.cn/module/wap/sbookcd.jsp?goodid=65351)" by the [CLab](https://clab.ia.ac.cn/) team. After more than two years of preparation, the book has finally been published.
+- I am honored to have participated in the writing of the book "[深度神经网络高效计算](https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=65351)" by the [CLab](https://clab.ia.ac.cn/) team. After more than two years of preparation, the book has finally been published.
 
 ## Selected Papers
+- [Thinking with Images by Selective Tool Use](https://openreview.net/pdf?id=QqjDJ285Tl)
+  - Yiqun Chen, Qinghao Hu, **Xiangyu He**, Xing Lan, Peisong Wang, Qiang Chen, Yingying Deng, Xiangbo Su, Kun Yao, Junyu han, Yifeng Pan, Jian Cheng
+  - Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027
+- [Inversion-free Style Transfer with Dual Rectified Flows](https://arxiv.org/abs/2511.20986)
+  - Yingying Deng, **Xiangyu He**, Fan Tang, Weiming Dong, Xucheng Yin
+  - IEEE Transactions on Image Processing (TIP), 2026
 - [Multi-turn Consistent Image Editing](https://arxiv.org/abs/2505.04320)
   - Zijun Zhou, Yingying Deng, **Xiangyu He**, Weiming Dong, Fan Tang
   - International Conference on Computer Vision (ICCV), 2025
